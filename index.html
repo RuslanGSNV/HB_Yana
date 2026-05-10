@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>For You ❤️</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="scene">
+
+    <div id="heartContainer" class="heart-container">
+
+      <div id="heart" class="heart"></div>
+
+      <div id="heartText" class="heart-text">
+        Click me 🖤!
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- VIDEO OVERLAY -->
+  <div id="videoOverlay" class="video-overlay hidden">
+    <video id="videoPlayer" playsinline></video>
+  </div>
+
+  <!-- FINAL SCREEN -->
+  <div id="finalScreen" class="final-screen hidden">
+    <img src="final.jpg" alt="Final" />
+    <h1>Happy Birthday ❤️</h1>
+  </div>
+
+  <!-- MUSIC -->
+  <audio id="bgMusic" loop>
+    <source src="MJ.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+  <div id="preload" style="display:none"></div>
+</body>
+</html>
